@@ -1,0 +1,608 @@
+body {
+    background-color: #21140E;
+    color: #F5DCC3;
+}
+
+
+/* ART GALLERY HEADING */
+
+.art-heading {
+    text-align: center;
+    padding: 15px;
+}
+
+.art-heading h2 {
+    color: #FFAD42;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.art-heading p {
+    color: #F5DCC3;
+}
+
+
+/* NAVIGATION */
+
+.art-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.art-navigation a {
+    text-decoration: none;
+}
+
+
+/* MAIN ART GALLERY */
+
+.art-gallery {
+    width: 85%;
+    max-width: 1400px;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+
+/* GALLERY SECTIONS */
+
+.gallery-section {
+    background-color: #38251B;
+    border: 1px solid #754322;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-section > h2 {
+    text-align: center;
+    color: #FFAD42;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.gallery-intro {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE ARTWORK GRID */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* INDIVIDUAL ARTWORK CARDS */
+
+.art-card {
+    min-width: 0;
+    background-color: #21140E;
+    border: 1px solid #754322;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.art-card:hover {
+    border-color: #FFAD42;
+    box-shadow: 0 0 18px rgba(255, 120, 30, 0.35);
+}
+
+
+/* ARTWORK IMAGES */
+
+.art-card a {
+    display: block;
+}
+
+.art-card img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    background-color: #17120F;
+    border-radius: 6px;
+    cursor: zoom-in;
+}
+
+
+/* CHARACTER DESCRIPTIONS */
+
+.art-card h3 {
+    color: #FFAD42;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.art-card p {
+    color: #F5DCC3;
+    line-height: 1.7;
+}
+
+.art-card .character-role {
+    color: #FFAD42;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+
+/* ARTWORK VIEWING NOTE */
+
+.gallery-note {
+    text-align: center;
+    color: #FFAD42;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+
+/* ARTWORK LIGHTBOX */
+
+.art-lightbox {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+
+    width: fit-content;
+    max-width: 94vw;
+    max-height: 94vh;
+    padding: 55px 20px 20px;
+    box-sizing: border-box;
+
+    background-color: #17120F;
+    color: #F5DCC3;
+
+    border: 2px solid #FFAD42;
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 15px #8b300c,
+        0 0 35px rgba(255, 106, 0, 0.3);
+
+    overflow: auto;
+    text-align: center;
+}
+
+
+/* DARKEN THE GALLERY BEHIND THE ARTWORK */
+
+.art-lightbox::backdrop {
+    background-color: rgba(10, 5, 2, 0.92);
+}
+
+
+/* EXPANDED ARTWORK IMAGE */
+
+#lightbox-image {
+    display: block;
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 72vh;
+
+    object-fit: contain;
+    margin: 0 auto;
+
+    border-radius: 6px;
+}
+
+
+/* EXPANDED ARTWORK CAPTION */
+
+#lightbox-caption {
+    color: #FFAD42;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    margin: 15px 0 0;
+}
+
+
+/* LIGHTBOX CLOSE BUTTON */
+
+.lightbox-close {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 38px;
+    height: 38px;
+    padding: 0;
+
+    background-color: #38251B;
+    color: #FFAD42;
+
+    border: 1px solid #FFAD42;
+    border-radius: 50%;
+
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.lightbox-close:hover {
+    background-color: #321508;
+    color: #FFF1CE;
+
+    box-shadow:
+        0 0 8px #FF6A00,
+        0 0 18px #8b300c;
+}
+
+.lightbox-close:focus-visible {
+    outline: 2px solid #FFF1CE;
+    outline-offset: 3px;
+}
+
+
+/* FUTURE ARTWORK SECTIONS */
+
+.gallery-placeholder {
+    background-color: #21140E;
+    border: 1px dashed #754322;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gallery-placeholder h3 {
+    color: #FFAD42;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.gallery-placeholder p {
+    color: #F5DCC3;
+}
+
+
+/* CLOSING MOTTO */
+
+.gallery-closing {
+    text-align: center;
+    color: #FFAD42;
+    font-weight: bold;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    margin: 40px 0;
+}
+
+
+/* FOOTER */
+
+.art-footer {
+    text-align: center;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.art-footer p {
+    margin: 5px 0;
+}
+
+.art-footer .forge-button {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .art-gallery {
+        width: 94%;
+    }
+
+    .gallery-section {
+        padding: 18px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .art-card {
+        padding: 15px;
+    }
+
+    .art-card img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .gallery-section > h2 {
+        font-size: 1.2rem;
+        letter-spacing: 2px;
+    }
+
+    .art-navigation {
+        gap: 10px;
+    }
+
+    .gallery-closing {
+        font-size: 0.9rem;
+    }
+
+    .art-lightbox {
+        max-width: 96vw;
+        padding: 55px 10px 15px;
+    }
+
+    #lightbox-image {
+        max-height: 70vh;
+    }
+
+    #lightbox-caption {
+        font-size: 0.9rem;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .art-card,
+    .lightbox-close {
+        transition: none;
+    }
+
+}
+
+/* FORGE FREQUENCY ALBUM COLLECTION */
+
+.album-collection {
+    width: 100%;
+    margin: 25px auto;
+}
+
+
+/* ALBUM COVER */
+
+.album-cover {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    background-color: #21140E;
+    border: 2px solid #754322;
+    border-radius: 12px;
+
+    text-align: center;
+    list-style: none;
+    cursor: pointer;
+
+    transition: border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+
+/* REMOVE DEFAULT EXPANSION ARROW */
+
+.album-cover::-webkit-details-marker {
+    display: none;
+}
+
+.album-cover::marker {
+    content: "";
+}
+
+
+/* ALBUM COVER GLOW */
+
+.album-cover:hover,
+.album-collection[open] > .album-cover {
+    border-color: #FFAD42;
+
+    box-shadow:
+        0 0 10px #8b300c,
+        0 0 25px rgba(255, 120, 30, 0.3);
+}
+
+.album-cover:focus-visible {
+    outline: 2px solid #FFAD42;
+    outline-offset: 4px;
+}
+
+
+/* ALBUM COVER IMAGE */
+
+.album-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+/* ALBUM TITLE */
+
+.album-cover h3 {
+    color: #FFAD42;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    margin: 15px 0 8px;
+}
+
+.album-cover p {
+    color: #F5DCC3;
+    line-height: 1.6;
+}
+
+.album-cover .album-volume {
+    color: #FFAD42;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+
+/* EXPLORE AND CLOSE COLLECTION LABELS */
+
+.album-open-text,
+.album-close-text {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+
+    background-color: #17120F;
+    color: #FFAD42;
+
+    border: 1px solid #754322;
+    border-radius: 6px;
+
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* SWITCH LABEL WHEN COLLECTION OPENS */
+
+.album-close-text {
+    display: none;
+}
+
+.album-collection[open] .album-open-text {
+    display: none;
+}
+
+.album-collection[open] .album-close-text {
+    display: block;
+}
+
+
+/* EXPANDED ALBUM ARTWORK GRID */
+
+.album-grid {
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid #754322;
+}
+
+.album-grid .art-card h3 {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+/* MOBILE ALBUM DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    .album-cover {
+        max-width: 300px;
+        padding: 15px;
+    }
+
+    .album-cover h3 {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+    }
+
+    .album-grid {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .album-cover {
+        transition: none;
+    }
+
+}
+
+/* INTERNAL GALLERY NAVIGATION */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.gallery-section {
+    scroll-margin-top: 25px;
+}
+
+.art-navigation .forge-button {
+    text-align: center;
+    white-space: normal;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* MOBILE GALLERY NAVIGATION */
+
+@media screen and (max-width: 700px) {
+
+    .art-navigation .forge-button {
+        font-size: 0.85rem;
+        padding: 12px 18px;
+    }
+
+}
+
+
+/* ACCESSIBLE SMOOTH SCROLLING */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+/* GALLERY BACK TO TOP BUTTONS */
+
+.gallery-back-top {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.gallery-back-top .forge-button {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    padding: 12px 22px;
+}

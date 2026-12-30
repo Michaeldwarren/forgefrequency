@@ -1,0 +1,460 @@
+body {
+    position: relative;
+    background-color: #21140E;
+    color: #F5DCC3;
+
+    overflow-x: hidden;
+}
+
+
+/* MUSIC ROOM HEADING */
+
+.music-heading {
+    text-align: center;
+    padding: 10px;
+}
+
+.music-heading h2 {
+    color: #FFAD42;
+    letter-spacing: 4px;
+}
+
+.music-heading p {
+    color: #F5DCC3;
+}
+
+
+/* MUSIC ROOM NAVIGATION */
+
+.music-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.music-navigation a {
+    text-decoration: none;
+}
+
+
+/* MAIN MUSIC ROOM */
+
+.music-room {
+    width: 80%;
+    min-height: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+
+    display: flex;
+    gap: 30px;
+
+    background-color: #38251B;
+    border: 1px solid #754322;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+}
+
+
+/* SONG LIST */
+
+.song-list {
+    width: 30%;
+    min-width: 190px;
+}
+
+.song-list h2 {
+    text-align: center;
+    color: #FFAD42;
+    margin-bottom: 25px;
+}
+
+
+/* VOLUME ONE ALBUM BUTTON */
+
+.album-button {
+    display: block;
+    width: 100%;
+    padding: 18px 10px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        #38251B,
+        #17120f
+    );
+
+    color: #FFAD42;
+    border: 2px solid #FFAD42;
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.5;
+
+    cursor: pointer;
+    transition: all 0.35s ease;
+
+    box-shadow: 0 0 10px #8b300c;
+}
+
+.album-button span {
+    display: block;
+    margin-top: 6px;
+
+    color: #F5DCC3;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.album-button:hover,
+.album-button.active {
+    background: #321508;
+    color: #FFF1CE;
+    border-color: #FFF1CE;
+
+    box-shadow:
+        0 0 8px #FFAD42,
+        0 0 18px #FF6A00,
+        0 0 30px #C83200,
+        inset 0 0 12px #A83208;
+}
+
+.album-button:focus-visible {
+    outline: 2px solid #FFF1CE;
+    outline-offset: 4px;
+}
+
+
+/* INDIVIDUAL SONG BUTTONS */
+
+.song-button {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 14px;
+
+    background: #17120f;
+    color: #FFAD42;
+    border: 1px solid #754322;
+    border-radius: 8px;
+
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.song-button:hover,
+.song-button.active {
+    color: #FFF1CE;
+    background: #321508;
+    border-color: #FFAD42;
+
+    box-shadow:
+        0 0 8px #FF6A00,
+        0 0 18px #FF4500,
+        0 0 35px #C83200,
+        inset 0 0 12px #A83208;
+}
+
+
+/* PLAYER AREA */
+
+.player-area {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    position: relative;
+}
+
+.album-art {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto 20px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: #17120f;
+    color: #FFAD42;
+    border: 2px solid #754322;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #8b300c;
+}
+
+.album-art h2 {
+    letter-spacing: 4px;
+    color: #FFAD42;
+}
+
+#song-title {
+    color: #FFAD42;
+}
+
+#song-description {
+    color: #F5DCC3;
+}
+
+/* FORGE FREQUENCY AUDIO PLAYER */
+
+#music-player {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 15px;
+
+    border: 1px solid #FFAD42;
+    border-radius: 30px;
+    background-color: #17120F;
+
+    box-shadow: 0 0 12px #8b300c;
+
+    color-scheme: dark;
+}
+
+
+/* AUDIO PLAYER CONTROL PANEL */
+
+#music-player::-webkit-media-controls-panel {
+    background-color: #38251B;
+}
+
+
+/* AUDIO PLAYER CONTROL COLOURS */
+
+#music-player::-webkit-media-controls-play-button,
+#music-player::-webkit-media-controls-mute-button,
+#music-player::-webkit-media-controls-timeline,
+#music-player::-webkit-media-controls-volume-slider,
+#music-player::-webkit-media-controls-current-time-display,
+#music-player::-webkit-media-controls-time-remaining-display {
+    filter: sepia(1) saturate(2);
+}
+
+
+/* AUDIO PLAYER HOVER EFFECT */
+
+#music-player:hover {
+    box-shadow:
+        0 0 8px #FF6A00,
+        0 0 18px #8b300c;
+}
+
+
+/* SONG ALBUM ARTWORK */
+
+#song-art {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+}
+
+
+/* DEFAULT ALBUM COVER */
+
+#album-placeholder {
+    width: 100%;
+    height: 100%;
+}
+
+#album-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* ARTWORK VISIBILITY */
+
+#song-art[hidden],
+#album-placeholder[hidden] {
+    display: none;
+}
+
+
+/* MUSIC ROOM FOOTER */
+
+.music-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 700px) {
+
+    .music-room {
+        width: 90%;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .song-list {
+        width: 100%;
+    }
+
+    .player-area {
+        width: 100%;
+    }
+
+}
+
+
+/* WORKSHOP MASCOTS */
+
+.workshop-mascots {
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    z-index: 2;
+}
+
+.gremlins {
+    width: 400px;
+    height: auto;
+    display: block;
+}
+
+/* =================================
+   FORGE FREQUENCY PLAYBACK OPTIONS
+================================= */
+
+.playback-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto 0;
+    box-sizing: border-box;
+}
+
+
+/* PLAYBACK BUTTONS */
+
+.playback-button {
+    padding: 12px 16px;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    background: #17120F;
+    color: #FFAD42;
+
+    border: 1px solid #754322;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+
+/* PLAYBACK BUTTON HOVER */
+
+.playback-button:hover {
+    background: #321508;
+    color: #FFF1CE;
+    border-color: #FFAD42;
+
+    box-shadow: 0 0 8px #FF6A00;
+}
+
+
+/* ACTIVE PLAYBACK MODE */
+
+.playback-button.active {
+    background: #321508;
+    color: #FFF1CE;
+    border-color: #FFAD42;
+
+    box-shadow:
+        0 0 8px #FFAD42,
+        0 0 18px #FF6A00,
+        inset 0 0 10px #A83208;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.playback-button:focus-visible {
+    outline: 2px solid #FFF1CE;
+    outline-offset: 4px;
+}
+
+
+/* MOBILE PLAYBACK OPTIONS */
+
+@media (max-width: 700px) {
+
+    .playback-options {
+        gap: 10px;
+    }
+
+    .playback-button {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+
+
+/* =================================
+   MUSIC ROOM OVERFLOW CORRECTIONS
+================================= */
+
+.music-navigation,
+.music-room,
+.song-list,
+.song-button,
+.player-area,
+.album-art,
+#music-player,
+.playback-options,
+.playback-button,
+.music-footer {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+
+/* KEEP FOOTER CREDITS RESPONSIVE */
+
+.music-footer .footer-text {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+
+/* ALLOW BUTTON TEXT TO WRAP */
+
+.song-button,
+.album-button,
+.playback-button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+

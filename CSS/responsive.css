@@ -1,0 +1,842 @@
+/* =================================
+   FORGE FREQUENCY RESPONSIVE DESIGN
+================================= */
+
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media screen and (max-width: 1024px) {
+
+    /* HEADER */
+
+    .header-content {
+        gap: 20px;
+    }
+
+    .brand h1 {
+        font-size: 32px;
+    }
+
+    /* NAVIGATION */
+
+    .nav-bar {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* CONTENT SECTIONS */
+
+    .section,
+    .contact-section {
+        width: 90%;
+        padding: 25px;
+    }
+
+    /* MASCOTS */
+
+    .hooty-image,
+    .contact-steve img {
+        width: 180px;
+        max-width: 100%;
+    }
+
+}
+
+
+/* =================================
+   MOBILE PHONES
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* BODY */
+
+    body {
+        margin: 0;
+    }
+
+
+    /* WELCOME SCREEN */
+
+    .welcome-screen {
+        overflow-y: auto;
+    }
+
+    .welcome-content {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+        gap: 25px;
+        margin: auto;
+    }
+
+    .welcome-logo {
+        width: 100%;
+    }
+
+    .welcome-logo img {
+        width: 100%;
+        max-height: 60vh;
+    }
+
+    .enter-button {
+        max-width: 100%;
+        padding: 15px 20px;
+        font-size: 14px;
+        letter-spacing: 2px;
+        white-space: normal;
+    }
+
+    .enter-button:hover {
+        transform: none;
+    }
+
+
+    /* HEADER AND LOGO */
+
+    header {
+        padding: 15px 0;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .logo {
+        width: 85px;
+    }
+
+    .brand h1 {
+        font-size: 26px;
+    }
+
+    .brand p {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+
+    /* NAVIGATION */
+
+    .nav-bar {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .nav-bar .forge-button {
+        width: auto;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 10px 14px;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .forge-divider {
+        width: 90%;
+    }
+
+
+    /* MAIN CONTENT SECTIONS */
+
+    .section,
+    .contact-section {
+        width: 94%;
+        min-height: 0;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    #home h2,
+    #about h2 {
+        font-size: 22px;
+    }
+
+    .section-motto {
+        font-size: 13px;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    #home p,
+    #about p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+
+    /* CONTACT SECTION */
+
+    .contact-section {
+        flex-direction: column;
+        gap: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-section > div:first-child {
+        text-align: center;
+    }
+
+
+    /* MASCOTS */
+
+    .hooty {
+        position: static;
+        margin: 15px auto;
+    }
+
+    .hooty-image,
+    .contact-steve img {
+        width: 140px;
+        max-width: 100%;
+        margin: auto;
+    }
+
+
+    /* FRIENDS OF THE FORGE */
+
+    .forge-supporters {
+        width: 94%;
+        margin: 25px auto;
+        padding: 20px 0;
+        box-sizing: border-box;
+    }
+
+    .forge-supporters h2 {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+
+    .forge-supporters p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .supporter-group {
+        gap: 30px;
+        padding: 0 15px;
+    }
+
+    .supporter-group a {
+        font-size: 16px;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .footer-content {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+/* =================================
+   MUSIC ROOM RESPONSIVE DESIGN
+================================= */
+
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media screen and (max-width: 1024px) {
+
+    .music-room {
+        width: 92%;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .music-navigation {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .album-art {
+        max-width: 320px;
+        box-sizing: border-box;
+    }
+
+    .song-list {
+        min-width: 160px;
+    }
+
+    .album-button {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .gremlins {
+        width: 200px;
+        max-width: 100%;
+    }
+
+    .workshop-mascots {
+        position: static;
+        margin: 20px auto;
+    }
+
+    .workshop-mascots img {
+        margin: auto;
+    }
+
+}
+
+
+/* =================================
+   MUSIC ROOM MOBILE PHONES
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    /* MUSIC ROOM HEADING */
+
+    .music-heading {
+        padding: 10px 15px;
+    }
+
+    .music-heading h2 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .music-heading p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* MUSIC NAVIGATION */
+
+    .music-navigation {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .music-navigation .forge-button {
+        width: auto;
+        min-width: 0;
+        max-width: 100%;
+        padding: 10px 14px;
+        box-sizing: border-box;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+
+    /* MAIN MUSIC ROOM */
+
+    .music-room {
+        width: 94%;
+        min-height: 0;
+        margin: 20px auto;
+        padding: 15px;
+
+        flex-direction: column;
+        gap: 25px;
+    }
+
+
+    /* SONG COLLECTION */
+
+    .song-list {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .song-list h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+
+    /* ALBUM BUTTON */
+
+    .album-button {
+        width: 100%;
+        padding: 14px 10px;
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .album-button span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+
+    /* INDIVIDUAL SONG BUTTONS */
+
+    .song-button {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px 10px;
+        font-size: 14px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* PLAYER AREA */
+
+    .player-area {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    /* ALBUM ARTWORK */
+
+    .album-art {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        box-sizing: border-box;
+        margin: 0 auto 20px;
+    }
+
+    .album-art h2 {
+        font-size: 20px;
+        letter-spacing: 2px;
+    }
+
+
+    /* SONG INFORMATION */
+
+    #song-title {
+        font-size: 22px;
+        overflow-wrap: anywhere;
+    }
+
+    #song-description {
+        font-size: 15px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* AUDIO PLAYER */
+
+    #music-player {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 15px auto 0;
+    }
+
+
+    /* WORKSHOP MASCOTS */
+
+    .workshop-mascots {
+        position: static;
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .gremlins {
+        width: 160px;
+        max-width: 100%;
+        margin: auto;
+    }
+
+
+    /* MUSIC ROOM FOOTER */
+
+    .music-footer {
+        padding: 20px 15px;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+}
+
+/* =================================
+   ART GALLERY RESPONSIVE DESIGN
+================================= */
+
+
+/* TABLETS AND SMALLER SCREENS */
+
+@media screen and (max-width: 1024px) {
+
+    /* GALLERY CONTAINER */
+
+    .art-gallery {
+        width: 94%;
+    }
+
+    .gallery-section {
+        padding: 22px;
+    }
+
+    .gallery-grid {
+        gap: 18px;
+    }
+
+    .art-card {
+        padding: 15px;
+    }
+
+    .art-card img {
+        height: 280px;
+    }
+
+
+    /* GALLERY NAVIGATION */
+
+    .art-navigation {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .art-navigation .forge-button {
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+
+/* =================================
+   ART GALLERY MOBILE PHONES
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    /* GALLERY HEADING */
+
+    .art-heading {
+        padding: 10px 15px;
+    }
+
+    .art-heading h2 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .art-heading p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* GALLERY NAVIGATION */
+
+    .art-navigation {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .art-navigation .forge-button {
+        width: auto;
+        min-width: 0;
+        max-width: 100%;
+        padding: 10px 14px;
+        font-size: 13px;
+        letter-spacing: 1px;
+        white-space: normal;
+    }
+
+
+    /* MAIN ART GALLERY */
+
+    .art-gallery {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+
+    /* GALLERY SECTIONS */
+
+    .gallery-section {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .gallery-section > h2 {
+        font-size: 20px;
+        letter-spacing: 2px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .gallery-intro {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+
+    /* SINGLE COLUMN ARTWORK GRID */
+
+    .gallery-grid,
+    .album-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+
+    /* ARTWORK CARDS */
+
+    .art-card {
+        padding: 12px;
+    }
+
+    .art-card img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: contain;
+    }
+
+    .art-card h3 {
+        font-size: 18px;
+        letter-spacing: 1px;
+        overflow-wrap: anywhere;
+    }
+
+    .art-card p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .art-card .character-role {
+        font-size: 14px;
+    }
+
+
+    /* ALBUM COLLECTION */
+
+    .album-collection {
+        margin: 20px auto;
+    }
+
+    .album-cover {
+        width: 100%;
+        max-width: 300px;
+        padding: 15px;
+    }
+
+    .album-cover h3 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .album-cover .album-volume {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .album-open-text,
+    .album-close-text {
+        font-size: 13px;
+        padding: 12px 8px;
+    }
+
+    .album-grid {
+        margin-top: 25px;
+        padding-top: 20px;
+    }
+
+
+    /* ENLARGED ARTWORK VIEWER */
+
+    .art-lightbox {
+        max-width: 96vw;
+        max-height: 94vh;
+        max-height: 94dvh;
+        padding: 65px 10px 15px;
+    }
+
+    #lightbox-image {
+        max-width: 100%;
+        max-height: 65vh;
+        max-height: 65dvh;
+        object-fit: contain;
+    }
+
+    #lightbox-caption {
+        font-size: 14px;
+        letter-spacing: 1px;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* LARGER CLOSE BUTTON FOR TOUCHSCREENS */
+
+    .lightbox-close {
+        width: 44px;
+        height: 44px;
+        top: 8px;
+        right: 8px;
+    }
+
+
+    /* GALLERY NOTES AND MOTTO */
+
+    .gallery-note {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .gallery-closing {
+        font-size: 14px;
+        letter-spacing: 2px;
+        margin: 25px 10px;
+    }
+
+
+    /* BACK TO TOP BUTTONS */
+
+    .gallery-back-top {
+        margin-top: 20px;
+    }
+
+    .gallery-back-top .forge-button {
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 13px;
+        padding: 12px 18px;
+        text-align: center;
+    }
+
+
+    /* GALLERY FOOTER */
+
+    .art-footer {
+        padding: 20px 15px;
+        font-size: 13px;
+    }
+
+}
+
+/* ART GALLERY OVERFLOW REFINEMENTS */
+
+@media screen and (max-width: 1024px) {
+
+    /* LONG NAVIGATION BUTTONS */
+
+    .art-navigation .forge-button {
+        width: auto;
+        min-width: 0;
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        font-size: 13px;
+        letter-spacing: 1px;
+        padding: 12px 14px;
+        box-sizing: border-box;
+    }
+
+
+    /* LONG GALLERY TITLES */
+
+    .gallery-section h2,
+    .gallery-section h3,
+    .album-cover h3,
+    .gallery-closing {
+        max-width: 100%;
+        font-size: 18px;
+        letter-spacing: 1px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.5;
+    }
+
+
+    /* KEEP ALBUM COVER WITHIN CONTAINER */
+
+    .album-cover {
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+
+@media screen and (max-width: 700px) {
+
+    .gallery-section h2,
+    .album-cover h3 {
+        font-size: 16px;
+    }
+
+    .gallery-closing {
+        font-size: 14px;
+    }
+
+}
+
+/* FINAL ART NAVIGATION OVERFLOW FIX */
+
+@media screen and (max-width: 1024px) {
+
+    .art-navigation {
+        width: 100%;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: center;
+        min-width: 0;
+    }
+
+    .art-navigation .forge-button {
+        width: 100%;
+        max-width: 300px;
+        min-width: 0;
+        margin: 0;
+        box-sizing: border-box;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-align: center;
+        transform: none;
+    }
+
+    .art-navigation .forge-button:hover {
+        transform: none;
+    }
+
+}
+
+/* RESPONSIVE PLAYBACK BUTTONS */
+
+@media (max-width: 1024px) {
+
+    .playback-options {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .playback-button {
+        width: 100%;
+        max-width: 250px;
+        white-space: normal;
+        box-sizing: border-box;
+    }
+
+}
+
+/* FINAL MUSIC NAVIGATION OVERFLOW FIX */
+
+.music-navigation {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0 auto;
+}

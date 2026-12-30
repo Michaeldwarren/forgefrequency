@@ -1,0 +1,141 @@
+/* FRIENDS OF THE FORGE */
+
+.forge-supporters {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 25px 0;
+    text-align: center;
+    background-color: #38251B;
+    border: 1px solid #754322;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+}
+
+
+/* SUPPORTERS HEADING */
+
+.forge-supporters h2 {
+    color: #FFAD42;
+    letter-spacing: 4px;
+    margin: 0 10px 10px;
+    text-shadow: 0 0 12px rgba(255, 173, 66, 0.3);
+}
+
+.forge-supporters p {
+    color: #F5DCC3;
+    margin: 10px 15px 25px;
+}
+
+
+/* SCROLLING SUPPORTER BAR */
+
+.supporter-ticker {
+    width: 100%;
+    overflow: hidden;
+    background-color: #21140E;
+    border-top: 1px solid #754322;
+    border-bottom: 1px solid #754322;
+    padding: 18px 0;
+}
+
+
+/* SCROLLING TRACK */
+
+.supporter-track {
+    display: flex;
+    width: max-content;
+    min-width: 200%;
+    animation: supporter-scroll 22s linear infinite;
+}
+
+
+/* SUPPORTER GROUPS */
+
+.supporter-group {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: center;
+    justify-content: space-around;
+    gap: 60px;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+
+/* SUPPORTER LINKS */
+
+.supporter-group a {
+    color: #FFAD42;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+
+/* GLOWING HOVER EFFECT */
+
+.supporter-group a:hover,
+.supporter-group a:focus-visible {
+    color: #FFE0A3;
+    text-shadow:
+        0 0 5px #FFAD42,
+        0 0 15px #FF8C00,
+        0 0 25px #FF4500;
+}
+
+
+/* DECORATIVE DIVIDERS */
+
+.supporter-divider {
+    color: #B86B32;
+    font-size: 20px;
+}
+
+
+/* CONTINUOUS SCROLLING ANIMATION */
+
+@keyframes supporter-scroll {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+
+/* PAUSE WHEN VISITORS INTERACT */
+
+.supporter-ticker:hover .supporter-track,
+.supporter-ticker:focus-within .supporter-track {
+    animation-play-state: paused;
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .supporter-track {
+        animation: none;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .supporter-group {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .supporter-group[aria-hidden="true"] {
+        display: none;
+    }
+
+}

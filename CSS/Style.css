@@ -1,0 +1,363 @@
+
+/* body  */
+/* FORGE FREQUENCY COLOUR THEME */
+
+
+
+body {
+    background-color: #21140E;
+    color: #F5DCC3;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =================================
+   FORGE FREQUENCY WELCOME SCREEN
+================================= */
+
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle, #4a210e 0%, #1b100b 65%, #090605 100%);
+
+    text-align: center;
+}
+
+.welcome-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+/* MISS FORGE WELCOME IMAGE */
+
+.welcome-logo img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    max-height: 70vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 0 30px #ff6a00;
+}
+
+/* ENTER THE FORGE BUTTON */
+
+.enter-button {
+    padding: 18px 45px;
+
+    background: #17120f;
+    color: #ffad42;
+
+    border: 2px solid #ff6a00;
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.enter-button:hover {
+    background: #321508;
+    color: #fff1ce;
+
+    box-shadow:
+        0 0 10px #ff6a00,
+        0 0 25px #ff4500,
+        0 0 45px #c83200;
+
+    transform: scale(1.08);
+}
+
+.welcome-screen {
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.welcome-screen.welcome-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+
+
+
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 0;
+}
+
+/* LOGO AND BRAND */
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* FF LOGO */
+
+.logo {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* TITLE AND MOTTO */
+
+.brand {
+    text-align: center;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+.brand p {
+    margin: 8px 0 0;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+
+/* Nav bar */
+
+nav {
+    width: 100%;
+    
+}
+
+.nav-bar {
+    width: 80%;
+    margin: 10px auto 0;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.forge-divider {
+    width: 80%;
+    margin: 15px auto;
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgb(180, 75, 25),
+        rgb(240, 140, 40),
+        rgb(180, 75, 25),
+        transparent
+    );
+}
+
+/* Main content sections */
+
+.section {
+    width: 80%;
+    min-height: 250px;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+
+   background-color: #38251B;
+    border: 1px solid #754322;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* SHARED FOOTER */
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+    text-align: center;
+    padding: 20px 15px;
+    line-height: 1.6;
+}
+
+
+/* HOME AND ABOUT HEADINGS */
+
+#home h2,
+#about h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #FFAD42;
+    margin-bottom: 10px;
+}
+
+
+/* SECTION MOTTOS */
+
+.section-motto {
+    text-align: center;
+    font-size: 1rem;
+    color: #FFAD42;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+
+/* SECTION PARAGRAPHS */
+
+#home p,
+#about p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+
+/* CLOSING STATEMENT */
+
+#about .section-closing {
+    text-align: center;
+    color: #FFAD42;
+    margin-top: 30px;
+}
+
+
+
+/* HOOTY */
+.hooty {
+    position: absolute;
+    top: 20px;
+    right: 0px;
+    z-index: 2;
+}
+
+.hooty-image {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+/* CONTACT SECTION AND STEVE */
+.contact-section {
+    width: 80%;
+    min-height: 250px;
+    margin: 30px auto;
+    padding: 30px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+
+    background-color: #38251B;
+    border: 1px solid #754322;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+    border-radius: 10px;
+}
+
+.contact-section > div:first-child {
+    text-align: left;
+}
+
+.contact-steve img {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+/* =================================
+   FORGE FREQUENCY LINKS
+================================= */
+
+a {
+    color: #FFAD42;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #FFF1CE;
+    text-shadow:
+        0 0 5px #FF6A00,
+        0 0 12px #FF6A00;
+}
+
+/* FORGE COLLABORATION MOTTO */
+
+.forge-motto {
+    color: #FFAD42;
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/* SHARED RESPONSIVE HEADER AND NAVIGATION */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .logo {
+        width: 85px;
+    }
+
+    .brand h1 {
+        font-size: 28px;
+    }
+
+    .brand p {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .nav-bar {
+        width: 90%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .footer-text {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+}
+
+/* SHARED SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* RESPECT REDUCED MOTION PREFERENCES */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

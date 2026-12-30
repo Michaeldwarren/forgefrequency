@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forge Frequency | Music Room</title>
+
+    <link rel="stylesheet" href="CSS/music.css">
+    <link rel="stylesheet" href="CSS/Style.css">
+    <link rel="stylesheet" href="CSS/buttons.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="header-content">
+
+            <img src="Images/FF.png"
+                 alt="Forge Frequency logo"
+                 class="logo">
+
+            <div class="brand">
+                <h1>FORGE FREQUENCY</h1>
+                <p>LISTEN • FEEL • BELONG</p>
+            </div>
+
+        </div>
+
+        <div class="music-heading">
+            <h2>THE MUSIC ROOM</h2>
+            <p>Explore the sounds of Forge Frequency</p>
+        </div>
+
+        <hr class="forge-divider">
+
+        <!-- NAVIGATION -->
+        <nav class="music-navigation">
+
+            <a href="index.html" class="forge-button">
+                Home
+            </a>
+
+            <a href="art.html" class="forge-button">
+                Art
+            </a>
+
+        </nav>
+
+        <hr class="forge-divider">
+
+    </header>
+
+
+    <!-- MUSIC ROOM -->
+    <main>
+
+        <section class="music-room">
+
+            <!-- SONG LIST -->
+            <aside class="song-list">
+
+                <!-- ALBUM COVER BUTTON -->
+                <h2>
+                    <button type="button"
+                            class="album-button"
+                            id="album-button"
+                            title="View the Volume One album cover">
+                        FORGE FREQUENCY
+                        <span>VOLUME ONE</span>
+                    </button>
+                </h2>
+
+                <button type="button" class="song-button" data-song="0">
+                    Attractive Devotee
+                </button>
+
+                <button type="button" class="song-button" data-song="1">
+                    Drama Queen
+                </button>
+
+                <button type="button" class="song-button" data-song="2">
+                    Share Your Hands With Me
+                </button>
+
+                <button type="button" class="song-button" data-song="3">
+                    When the Ice Is Thin
+                </button>
+
+                <button type="button" class="song-button" data-song="4">
+                    Words to Walls
+                </button>
+
+                <button type="button" class="song-button" data-song="5">
+                    Choose You
+                </button>
+
+                <button type="button" class="song-button" data-song="6">
+                    Home in My Arms
+                </button>
+
+                <button type="button" class="song-button" data-song="7">
+                    Power of the Crowd
+                </button>
+
+                <button type="button" class="song-button" data-song="8">
+                    One Plus One
+                </button>
+
+                <button type="button" class="song-button" data-song="9">
+                    Lost on a Beach
+                </button>
+
+            </aside>
+
+
+            <!-- PLAYER AREA -->
+            <section class="player-area">
+
+                <div class="album-art">
+
+                    <img id="song-art" src="" alt="" hidden>
+
+                    <!-- DEFAULT ALBUM COVER -->
+                    <div id="album-placeholder">
+
+                        <img src="Images/ForgeFrequencyVolumeOne.png"
+                             alt="Forge Frequency Volume One album cover"
+                             style="width: 100%; height: auto; display: block;">
+
+                    </div>
+
+                </div>
+
+                <h2 id="song-title">Choose a song</h2>
+
+                <p id="song-description">
+                    Select a song from our collection to begin listening.
+                </p>
+
+                <!-- AUDIO PLAYER -->
+
+                <audio id="music-player" controls preload="none">
+                    Your browser does not support audio playback.
+                </audio>
+
+
+                <!-- PLAYBACK OPTIONS -->
+
+                <div class="playback-options"
+                     role="group"
+                     aria-label="Playback options">
+
+                    <button type="button"
+                            id="shuffle-button"
+                            class="playback-button"
+                            aria-pressed="false"
+                            title="Play songs in random order">
+                        🔀 Shuffle
+                    </button>
+
+                    <button type="button"
+                            id="repeat-all-button"
+                            class="playback-button"
+                            aria-pressed="false"
+                            title="Repeat the entire collection">
+                        🔁 Repeat All
+                    </button>
+
+                    <button type="button"
+                            id="repeat-one-button"
+                            class="playback-button"
+                            aria-pressed="false"
+                            title="Repeat the current song">
+                        🔂 Repeat One
+                    </button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="music-footer">
+
+        <div class="footer-text">
+            <p>&copy; 2026 Forge Frequency</p>
+            <p>Created by XkiwibanditX (Mike)</p>
+            <p>In creative collaboration with Miss Forge (ChatGPT)</p>
+            <p class="forge-motto">
+                Where human imagination meets digital creativity.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="JavaScript/music.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+

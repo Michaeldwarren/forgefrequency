@@ -1,0 +1,25 @@
+
+.forge-button {
+    background: #17120f;
+    color: #ffad42;
+    border: 1px solid #a94716;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    box-shadow: 0 0 6px #8b300c;
+}
+
+.forge-button:hover {
+    color: #fff1ce;
+    border-color: #ff9b32;
+    background: #321508;
+    box-shadow:
+        0 0 8px #ff6a00,
+        0 0 18px #ff4500,
+        0 0 35px #c83200,
+        inset 0 0 12px #a83208;
+    transform: translateY(-2px);
+}

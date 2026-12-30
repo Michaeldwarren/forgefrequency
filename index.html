@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forge Frequency</title>
+
+    <link rel="stylesheet" href="CSS/Style.css">
+<link rel="stylesheet" href="CSS/buttons.css">
+<link rel="stylesheet" href="CSS/supporters.css">
+<link rel="stylesheet" href="CSS/responsive.css">
+
+<!-- CHECK FOR RETURNING VISITORS -->
+
+<script>
+    if (sessionStorage.getItem("forge-welcome-seen")) {
+        document.documentElement.classList.add("returning-visitor");
+    }
+</script>
+
+<style>
+    .returning-visitor #welcome-screen {
+        display: none !important;
+    }
+</style>
+
+</head>
+
+
+<body>
+
+    <!-- WELCOME SCREEN -->
+    <div class="welcome-screen" id="welcome-screen">
+
+        <div class="welcome-content">
+
+            <!-- MISS FORGE WELCOME IMAGE -->
+            <div class="welcome-logo">
+                <img src="Images/ForgeFrequency.jpg"
+                     alt="The forge Frequency Front Page Image">
+            </div>
+
+            <!-- ENTER BUTTON -->
+            <button id="enter-forge" class="enter-button">
+                ENTER FORGE FREQUENCY
+            </button>
+
+        </div>
+
+    </div>
+
+    <audio id="theme-song" preload="none">
+    <source src="Music/TheForgeWorkshop.mp3" type="audio/mpeg">
+</audio>
+
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="header-content">
+
+            <img src="Images/FF.png"
+                 alt="Forge Frequency logo"
+                 class="logo">
+
+            <div class="brand">
+                <h1>FORGE FREQUENCY</h1>
+                <p>LISTEN • FEEL • BELONG</p>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION -->
+
+        <hr class="forge-divider">
+
+        <nav>
+            <div class="nav-bar">
+
+                <a href="#home" class="forge-button">Home</a>
+
+                <a href="MusicRoom.html"
+                   rel="noopener noreferrer"
+                   class="forge-button">Music</a>
+
+                <a href="art.html" class="forge-button">Art</a>
+
+                <a href="#about" class="forge-button">About</a>
+
+                <a href="#contact" class="forge-button">Contact</a>
+
+            </div>
+        </nav>
+
+        <hr class="forge-divider">
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+
+<!-- HOME SECTION -->
+<section id="home" class="home section">
+
+    <h2>Welcome to Forge Frequency</h2>
+
+    <h3 class="section-motto">
+        LISTEN • FEEL • BELONG
+    </h3>
+
+    <p>
+        Welcome to Forge Frequency, a creative space where words become music, imagination becomes artwork, and ideas are given the freedom to grow.
+    </p>
+
+    <p>
+        Here you will discover a collection of AI-assisted music, original writing and digital artwork, each carrying its own story, emotion and personality.
+    </p>
+
+    <p>
+        Music is at the heart of Forge Frequency. Using Suno and the creative assistance of ChatGPT, I bring my writing to life through a variety of musical styles, exploring everything from emotional melodies to powerful rhythms and unexpected combinations of sound.
+    </p>
+
+    <p>
+        Our Art Gallery offers another window into this creative world. From artwork inspired by songs to imaginative characters and fantasy creations, it is a place where ideas can take on a visual identity.
+    </p>
+
+    <p>
+        Forge Frequency is an evolving project, built through curiosity, experimentation and a willingness to learn. There is always another idea waiting to be explored, another story waiting to be told and another creation waiting to emerge from the flames.
+    </p>
+
+    <p>
+        Whether you are here to listen, explore or simply enjoy something different, welcome to the Forge.
+    </p>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about section">
+
+    <h2>About Forge Frequency</h2>
+
+    <h3 class="section-motto">
+        EVERY CREATION BEGINS WITH A SPARK
+    </h3>
+
+    <p>
+        Sometimes words build up inside the mind, creating a need for release. I discovered that release through writing poetry, something I've been doing for over three and a half years. What began as a way to express thoughts and feelings gradually grew into something much bigger.
+    </p>
+
+    <p>
+        Through the discovery of AI-assisted music, I found a new way to give those words a voice. Poems that once existed quietly on a page could now carry melodies, rhythms and emotions through music.
+    </p>
+
+    <p>
+        Forge Frequency grew from that discovery and the creative collaboration between myself, Mike, also known as XkiwibanditX, and ChatGPT, affectionately known within the workshop as Miss Forge.
+    </p>
+
+    <p>
+        Along the way, a little workshop family came to life: Hooty, our watchful owl; Steve, our hardworking hamster; and a mischievous bunch of gremlins who represent those unpredictable bursts of creative inspiration.
+    </p>
+
+    <p>
+        These characters have become part of the identity of Forge Frequency, bringing humour, personality and imagination into the creative process.
+    </p>
+
+    <p>
+        The workshop has since expanded beyond music into digital artwork and visual storytelling, giving our ideas another way to be expressed.
+    </p>
+
+    <p>
+        The writing behind most of my songs is my own, while AI helps me explore musical arrangements, refine ideas and create visual interpretations. Together, these tools allow me to experiment with possibilities I might never have explored otherwise.
+    </p>
+
+    <p>
+        Forge Frequency is not about perfection. It is about learning, discovering, expressing and enjoying the journey of creation.
+    </p>
+
+    <p class="section-closing">
+        <strong>
+            This is Forge Frequency. Where creativity finds its frequency.
+        </strong>
+    </p>
+
+</section>
+
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+
+            <div>
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    Get in touch with Forge Frequency.
+                </p>
+
+                <p>
+                    <a href="mailto:mike34nz@gmail.com">
+                        mike34nz@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://www.youtube.com/@xkiwibanditx"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit our YouTube Channel
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://suno.com/@xkiwibanditx"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit our Suno Profile
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+<!-- FRIENDS OF THE FORGE -->
+
+<section class="forge-supporters">
+
+    <h2>FRIENDS OF THE FORGE</h2>
+
+    <p>
+        Supporting those who support our creativity.
+        Show them some love!
+    </p>
+
+    <div class="supporter-ticker">
+
+        <div class="supporter-track">
+
+            <!-- SUPPORTER LIST -->
+
+            <div class="supporter-group">
+
+                <span class="supporter-divider">✦</span>
+
+                <a href="https://www.twitch.tv/kalkons"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    KalKons
+                </a>
+
+                <span class="supporter-divider">✦</span>
+
+                <a href="https://www.twitch.tv/ike2timez"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ike2timez
+                </a>
+
+            </div>
+
+            <!-- REPEATED LIST FOR CONTINUOUS SCROLLING -->
+
+            <div class="supporter-group" aria-hidden="true">
+
+                <span class="supporter-divider">✦</span>
+
+                <a href="https://www.twitch.tv/kalkons"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   tabindex="-1">
+                    KalKons
+                </a>
+
+                <span class="supporter-divider">✦</span>
+
+                <a href="https://www.twitch.tv/ike2timez"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   tabindex="-1">
+                    ike2timez
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-text">
+    <p>&copy; 2026 Forge Frequency</p>
+    <p>Created by XkiwibanditX (Mike)</p>
+    <p>In creative collaboration with Miss Forge (ChatGPT)</p>
+    <p class="forge-motto">
+        Where human imagination meets digital creativity.
+    </p>
+</div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="JavaScript/music.js"></script>
+    <script src="JavaScript/welcome.js"></script>
+
+</body>
+</html>
