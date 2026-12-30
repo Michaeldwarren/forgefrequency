@@ -1,54 +1,55 @@
+
 // FORGE FREQUENCY - MUSIC PLAYER
 
 const songs = [
     {
         title: "Attractive Devotee",
-        file: "music/Attractive Devotee.mp3",
+        file: "Music/Attractive Devotee.mp3",
         artwork: "Images/AttractiveDevotee.png"
     },
     {
         title: "Drama Queen",
-        file: "music/Drama Queen.mp3",
+        file: "Music/Drama Queen.mp3",
         artwork: "Images/DramaQueen2.png"
     },
     {
         title: "Share Your Hands With Me",
-        file: "music/Share Your Hands With me.mp3",
+        file: "Music/Share Your Hands With Me.mp3",
         artwork: "Images/SYHWM.png"
     },
     {
         title: "When the Ice Is Thin",
-        file: "music/When the Ice Is Thin.mp3",
+        file: "Music/When the Ice Is Thin.mp3",
         artwork: "Images/WIT.png"
     },
     {
         title: "Words to Walls",
-        file: "music/Words to walls.mp3",
+        file: "Music/Words to walls.mp3",
         artwork: "Images/WordstoWalls.png"
     },
     {
         title: "Choose you",
-        file: "music/Choose_you.mp3",
+        file: "Music/Choose_you.mp3",
         artwork: "Images/ChooseYou.png"
     },
     {
         title: "Home in my arms",
-        file: "music/HMA.mp3",
+        file: "Music/HMA.mp3",
         artwork: "Images/HomeInMyArms.png"
     },
     {
         title: "Power of the crowd",
-        file: "music/PC.mp3",
+        file: "Music/PC.mp3",
         artwork: "Images/PoweroftheCrowd.png"
     },
     {
         title: "One Plus One",
-        file: "music/OPO.mp3",
-        artwork: "Images/OnePlusOne.png"
+        file: "Music/OPO.mp3",
+        artwork: "Images/OnePLusOne.png"
     },
     {
         title: "Lost on a beach",
-        file: "music/LB.mp3",
+        file: "Music/LB.mp3",
         artwork: "Images/LostonaBeach.png"
     }
 ];
