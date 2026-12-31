@@ -23,3 +23,127 @@
         inset 0 0 12px #a83208;
     transform: translateY(-2px);
 }
+
+
+/* =================================
+   SECONDARY PAGE NAVIGATION
+================================= */
+
+.page-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 95%;
+    margin: 15px auto;
+    box-sizing: border-box;
+}
+
+
+/* SECONDARY NAVIGATION BUTTONS */
+
+.page-navigation .page-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    font-size: 14px;
+    min-height: 44px;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+/* MOBILE SECONDARY NAVIGATION */
+
+@media screen and (max-width: 600px) {
+
+    .page-navigation {
+        gap: 8px;
+        margin: 12px auto;
+    }
+
+    .page-navigation .page-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* =================================
+   MUSIC ROOM VOLUME NAVIGATION
+================================= */
+
+.volume-navigation {
+    width: 95%;
+    margin: 18px auto;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.volume-label {
+    color: #f5dcc3;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.volume-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.volume-buttons .volume-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    font-size: 14px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+
+/* CURRENT VOLUME */
+
+.volume-buttons .active-volume {
+    background: #754322;
+    color: #ffad42;
+    border-color: #ffad42;
+    box-shadow: 0 0 10px #a94716;
+}
+
+
+/* UNAVAILABLE VOLUMES */
+
+.volume-buttons .volume-button:disabled {
+    opacity: 0.45;
+    cursor: default;
+    box-shadow: none;
+    transform: none;
+    background: #17120f;
+    color: #ffad42;
+    border-color: #a94716;
+}
+
+
+/* MOBILE VOLUME NAVIGATION */
+
+@media screen and (max-width: 600px) {
+
+    .volume-navigation {
+        margin: 12px auto;
+    }
+
+    .volume-buttons {
+        gap: 6px;
+    }
+
+}

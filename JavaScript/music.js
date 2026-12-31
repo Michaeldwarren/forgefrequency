@@ -107,9 +107,43 @@ function hideArtwork() {
 hideArtwork();
 
 
-// RETURN TO THE VOLUME ONE ALBUM COVER
+// TOGGLE BETWEEN ALBUM COVER AND SONG ARTWORK
 
-albumButton.addEventListener("click", hideArtwork);
+albumButton.addEventListener("click", function() {
+
+    // KEEP THE ALBUM COVER IF NO SONG IS SELECTED
+
+    if (currentSong < 0) return;
+
+
+    // SHOW THE CURRENT SONG ARTWORK
+
+    if (songArtwork.hidden) {
+
+        const selectedSong = songs[currentSong];
+
+        if (!selectedSong.artwork) return;
+
+        songArtwork.alt = selectedSong.title + " artwork";
+        songArtwork.src = selectedSong.artwork;
+
+        songArtwork.hidden = false;
+        songArtwork.style.display = "block";
+
+        albumPlaceholder.hidden = true;
+        albumPlaceholder.style.display = "none";
+
+        albumButton.classList.remove("active");
+
+    } else {
+
+        // RETURN TO THE ALBUM COVER
+
+        hideArtwork();
+
+    }
+
+});
 
 
 // SHOW ALBUM COVER IF AN IMAGE FAILS TO LOAD

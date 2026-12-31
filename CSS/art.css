@@ -606,3 +606,165 @@ html {
     letter-spacing: 2px;
     padding: 12px 22px;
 }
+
+
+/* =================================
+   CREATIVE EXPLORATIONS GALLERY
+================================= */
+
+#creative-explorations .gallery-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#creative-explorations .art-card {
+    width: 100%;
+    max-width: 340px;
+    box-sizing: border-box;
+}
+/* =================================
+   ARTWORK AND LYRICS LIGHTBOX
+================================= */
+
+.art-lightbox.has-lyrics {
+    width: 1100px;
+    max-width: 94vw;
+    max-height: 94vh;
+}
+
+.art-lightbox.has-lyrics .lightbox-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 25px;
+}
+
+.lightbox-artwork {
+    min-width: 0;
+}
+
+.art-lightbox.has-lyrics #lightbox-image {
+    width: 100%;
+    height: auto;
+    max-height: 72vh;
+    object-fit: contain;
+}
+
+
+/* SONG LYRICS PANEL */
+
+.lightbox-lyrics {
+    min-width: 0;
+    max-height: 72vh;
+    overflow-y: auto;
+
+    padding: 25px;
+    box-sizing: border-box;
+
+    background-color: #38251B;
+    border: 1px solid #754322;
+    border-radius: 10px;
+
+    text-align: left;
+
+    scrollbar-width: thin;
+    scrollbar-color: #A94716 #21140E;
+}
+
+.lightbox-lyrics[hidden] {
+    display: none;
+}
+
+.lightbox-lyrics h2 {
+    color: #FFAD42;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+#lyrics-text {
+    color: #F5DCC3;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: center;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* MOBILE ARTWORK AND LYRICS */
+
+@media screen and (max-width: 700px) {
+
+    .art-lightbox.has-lyrics {
+        width: 96vw;
+        max-width: 96vw;
+    }
+
+    .art-lightbox.has-lyrics .lightbox-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .art-lightbox.has-lyrics #lightbox-image {
+        max-height: 55vh;
+    }
+
+    .lightbox-lyrics {
+        max-height: none;
+        overflow-y: visible;
+        padding: 18px;
+    }
+
+    .lightbox-lyrics h2 {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+    }
+
+    #lyrics-text {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* ALBUM COLLECTIONS LAYOUT */
+
+.album-collections {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 25px;
+    width: 100%;
+}
+
+.album-collections > .album-collection {
+    min-width: 0;
+    margin: 15px 0;
+}
+
+/* EXPANDED COLLECTION USES FULL WIDTH */
+
+.album-collections > .album-collection[open] {
+    grid-column: 1 / -1;
+}
+
+/* MOBILE ALBUM LAYOUT */
+
+@media screen and (max-width: 700px) {
+
+    .album-collections {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
+
+.album-collections:has(> .album-collection[open])
+> .album-collection {
+    grid-column: 1 / -1;
+}

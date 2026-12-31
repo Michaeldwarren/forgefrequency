@@ -458,3 +458,47 @@ body {
 }
 
 
+/* =================================
+   DISCOVER MORE MUSIC
+================================= */
+
+.discover-music {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #38251B;
+    border: 1px solid #754322;
+    border-radius: 10px;
+}
+
+.discover-music h2 {
+    color: #FFAD42;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.discover-music p {
+    color: #F5DCC3;
+    max-width: 650px;
+    margin: 0 auto 20px;
+    line-height: 1.7;
+}
+
+.discover-music-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.discover-music-links .forge-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    text-align: center;
+    max-width: 100%;
+    box-sizing: border-box;
+}

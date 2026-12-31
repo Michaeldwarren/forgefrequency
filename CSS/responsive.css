@@ -163,11 +163,14 @@
         margin-bottom: 20px;
     }
 
-    #home p,
-    #about p {
-        font-size: 16px;
-        line-height: 1.7;
-    }
+    
+#home p,
+#about p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-wrap: pretty;
+}
+
 
 
     /* CONTACT SECTION */
@@ -839,4 +842,44 @@
     min-width: 0;
     box-sizing: border-box;
     margin: 0 auto;
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 700px) {
+
+    .music-room {
+        width: 90%;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .song-list {
+        width: 100%;
+    }
+
+    .player-area {
+        width: 100%;
+    }
+
+}
+
+/* =================================
+   DISCOVER MORE MUSIC RESPONSIVE
+================================= */
+
+@media (max-width: 1024px) {
+
+    .discover-music {
+        width: 92%;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .discover-music {
+        width: 90%;
+    }
+
 }

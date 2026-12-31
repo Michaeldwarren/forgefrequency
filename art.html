@@ -38,26 +38,45 @@
 
         <hr class="forge-divider">
 
-      <!-- NAVIGATION -->
-<nav class="art-navigation">
 
-    <a href="index.html" class="forge-button">
-        Home
-    </a>
+        <!-- MAIN WEBSITE NAVIGATION -->
 
-    <a href="MusicRoom.html" class="forge-button">
-        Music
-    </a>
+        <nav aria-label="Main navigation">
+            <div class="nav-bar">
 
-    <a href="#music-artwork" class="forge-button">
-        MUSIC-INSPIRED ARTWORK
-    </a>
+                <a href="index.html"
+                   class="forge-button">Home</a>
 
-    <a href="#creative-explorations" class="forge-button">
-        CREATIVE EXPLORATIONS
-    </a>
+                <a href="MusicRoom.html"
+                   class="forge-button">Music</a>
 
-</nav>
+            </div>
+        </nav>
+
+
+        <!-- INTERNAL GALLERY NAVIGATION -->
+
+        <nav aria-label="Gallery navigation">
+            <div class="page-navigation">
+
+                <a href="#meet-workshop"
+                   class="forge-button page-button">
+                    Meet the Workshop
+                </a>
+
+                <a href="#music-artwork"
+                   class="forge-button page-button">
+                    Music-Inspired Artwork
+                </a>
+
+                <a href="#creative-explorations"
+                   class="forge-button page-button">
+                    Creative Explorations
+                </a>
+
+            </div>
+        </nav>
+
 
         <hr class="forge-divider">
 
@@ -67,7 +86,7 @@
     <main class="art-gallery">
 
         <!-- MEET THE WORKSHOP -->
-        <section class="gallery-section">
+<section class="gallery-section" id="meet-workshop">
 
             <h2>MEET THE WORKSHOP</h2>
 
@@ -241,7 +260,7 @@
 
 
     <!-- FORGE FREQUENCY VOLUME ONE -->
-
+<div class="album-collections">
     <details class="album-collection">
 
         <summary class="album-cover">
@@ -276,7 +295,8 @@
             <article class="art-card">
 
                 <a href="Images/AttractiveDevotee.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/AttractiveDevotee.txt">
 
                     <img src="Images/AttractiveDevotee.png"
                          alt="Attractive Devotee"
@@ -294,7 +314,8 @@
             <article class="art-card">
 
                 <a href="Images/DramaQueen2.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/DramaQueen.txt">
 
                     <img src="Images/DramaQueen2.png"
                          alt="Drama Queen"
@@ -312,7 +333,8 @@
             <article class="art-card">
 
                 <a href="Images/SYHWM.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/SYHWM.txt">
 
                     <img src="Images/SYHWM.png"
                          alt="Share Your Hands With Me"
@@ -330,7 +352,8 @@
             <article class="art-card">
 
                 <a href="Images/WIT.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/WIT.txt">
 
                     <img src="Images/WIT.png"
                          alt="When the Ice Is Thin"
@@ -348,7 +371,8 @@
             <article class="art-card">
 
                 <a href="Images/WordstoWalls.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/WordstoWalls.txt">
 
                     <img src="Images/WordstoWalls.png"
                          alt="Words to Walls"
@@ -366,7 +390,8 @@
             <article class="art-card">
 
                 <a href="Images/ChooseYou.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/ChooseYou.txt">
 
                     <img src="Images/ChooseYou.png"
                          alt="Choose You"
@@ -384,7 +409,8 @@
             <article class="art-card">
 
                 <a href="Images/HomeInMyArms.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/HomeInMyArms.txt">
 
                     <img src="Images/HomeInMyArms.png"
                          alt="Home in My Arms"
@@ -402,7 +428,8 @@
             <article class="art-card">
 
                 <a href="Images/PoweroftheCrowd.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/PoweroftheCrowd.txt">
 
                     <img src="Images/PoweroftheCrowd.png"
                          alt="Power of the Crowd"
@@ -420,7 +447,8 @@
             <article class="art-card">
 
                 <a href="Images/OnePLusOne.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/OnePlusOne.txt">
 
                     <img src="Images/OnePLusOne.png"
                          alt="One Plus One"
@@ -438,7 +466,8 @@
             <article class="art-card">
 
                 <a href="Images/LostonaBeach.png"
-                   class="lightbox-link">
+   class="lightbox-link"
+   data-lyrics="Lyrics/VolumeOne/LostonaBeach.txt">
 
                     <img src="Images/LostonaBeach.png"
                          alt="Lost on a Beach"
@@ -458,6 +487,205 @@
         </p>
 
     </details>
+
+
+<!-- FORGE FREQUENCY VOLUME TWO -->
+
+<details class="album-collection">
+
+    <summary class="album-cover">
+
+        <img src="Images/VolumeTwo/ForgeFrequencyVolumeTwo.png"
+             alt="Forge Frequency Volume Two"
+             loading="lazy">
+
+        <h3>FORGE FREQUENCY</h3>
+
+        <p class="album-volume">VOLUME TWO</p>
+
+        <p>10 Individual Artworks</p>
+
+        <span class="album-open-text">
+            Explore Collection &#9660;
+        </span>
+
+        <span class="album-close-text">
+            Close Collection &#9650;
+        </span>
+
+    </summary>
+
+    <div class="gallery-grid album-grid">
+
+        <!-- ADULT CHILD MIND -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/Adultchildmind.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/Adultchildmind.txt">
+
+                <img src="Images/VolumeTwo/Adultchildmind.png"
+                     alt="Adult Child Mind"
+                     loading="lazy">
+            </a>
+
+            <h3>ADULT CHILD MIND</h3>
+        </article>
+
+
+        <!-- BLACKENED REPETITION -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/BlackenedRepetition.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/BlackenedRepetition.txt">
+
+                <img src="Images/VolumeTwo/BlackenedRepetition.png"
+                     alt="Blackened Repetition"
+                     loading="lazy">
+            </a>
+
+            <h3>BLACKENED REPETITION</h3>
+        </article>
+
+
+        <!-- BLISTER -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/Blister.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/Blister.txt">
+
+                <img src="Images/VolumeTwo/Blister.png"
+                     alt="Blister"
+                     loading="lazy">
+            </a>
+
+            <h3>BLISTER</h3>
+        </article>
+
+
+        <!-- FLICKERING LIGHT -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/FlickeringLight.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/FlickeringLight.txt">
+
+                <img src="Images/VolumeTwo/FlickeringLight.png"
+                     alt="Flickering Light"
+                     loading="lazy">
+            </a>
+
+            <h3>FLICKERING LIGHT</h3>
+        </article>
+
+
+        <!-- FOREST OF HYPE -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/ForestofHype.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/ForestofHype.txt">
+
+                <img src="Images/VolumeTwo/ForestofHype.png"
+                     alt="Forest of Hype"
+                     loading="lazy">
+            </a>
+
+            <h3>FOREST OF HYPE</h3>
+        </article>
+
+
+        <!-- HERMIT HEARTS PARADISE -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/HermitHeartsParadise.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/HermitHeartsParadise.txt">
+
+                <img src="Images/VolumeTwo/HermitHeartsParadise.png"
+                     alt="Hermit Hearts Paradise"
+                     loading="lazy">
+            </a>
+
+            <h3>HERMIT HEARTS PARADISE</h3>
+        </article>
+
+
+        <!-- HOW MANY FACES -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/HowManyFaces.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/HowManyFaces.txt">
+
+                <img src="Images/VolumeTwo/HowManyFaces.png"
+                     alt="How Many Faces"
+                     loading="lazy">
+            </a>
+
+            <h3>HOW MANY FACES</h3>
+        </article>
+
+
+        <!-- SPARK ME UP -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/SparkMeUp.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/SparkMeUp.txt">
+
+                <img src="Images/VolumeTwo/SparkMeUp.png"
+                     alt="Spark Me Up"
+                     loading="lazy">
+            </a>
+
+            <h3>SPARK ME UP</h3>
+        </article>
+
+
+        <!-- THE SEED -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/TheSeed.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/TheSeed.txt">
+
+                <img src="Images/VolumeTwo/TheSeed.png"
+                     alt="The Seed"
+                     loading="lazy">
+            </a>
+
+            <h3>THE SEED</h3>
+        </article>
+
+
+        <!-- THE WEDGE -->
+
+        <article class="art-card">
+            <a href="Images/VolumeTwo/thewedge.png"
+               class="lightbox-link"
+               data-lyrics="Lyrics/VolumeTwo/thewedge.txt">
+
+                <img src="Images/VolumeTwo/thewedge.png"
+                     alt="The Wedge"
+                     loading="lazy">
+            </a>
+
+            <h3>THE WEDGE</h3>
+        </article>
+
+    </div>
+
+    <p class="gallery-note">
+        Click any artwork to explore the full image
+        and accompanying song lyrics.
+    </p>
+
+</details>
+</div>
+
     <div class="gallery-back-top">
     <a href="#top" class="forge-button">
         &#8593; BACK TO TOP
@@ -478,13 +706,44 @@
                 and endless creative possibilities.
             </p>
 
-            <div class="gallery-placeholder">
+          
+            <div class="gallery-grid">
 
-                <h3>IMAGINATION WITHOUT BOUNDARIES</h3>
+                <!-- THE STRUGGLE WITHIN -->
 
-                <p>New worlds are waiting to be created...</p>
+                <article class="art-card">
+
+                    <a href="Images/Strugglewithin.png"
+                       class="lightbox-link">
+
+                        <img src="Images/Strugglewithin.png"
+                             alt="A phoenix struggling against a winged serpent"
+                             loading="lazy">
+
+                    </a>
+
+                    <h3>THE STRUGGLE WITHIN</h3>
+
+                    <p>
+                        A symbolic battle between the shadows
+                        of yesterday and the creative fire
+                        that carries us forward.
+                    </p>
+
+                    <p>
+                        Look beyond the battle itself.
+                        Hidden within the artwork are pieces
+                        of a much deeper story.
+                    </p>
+
+                </article>
 
             </div>
+
+            <p class="gallery-note">
+                Click any artwork to explore the full image.
+            </p>
+
                  <div class="gallery-back-top">
     <a href="#top" class="forge-button">
         &#8593; BACK TO TOP
@@ -519,24 +778,43 @@
     </footer>
 
 
-    <!-- ARTWORK LIGHTBOX -->
+    <!-- ARTWORK AND LYRICS LIGHTBOX -->
 
-    <dialog id="art-lightbox"
-            class="art-lightbox"
-            aria-label="Expanded artwork">
+<dialog id="art-lightbox"
+        class="art-lightbox"
+        aria-label="Expanded artwork">
 
-        <button type="button"
-                id="lightbox-close"
-                class="lightbox-close"
-                aria-label="Close artwork">
-            &times;
-        </button>
+    <button type="button"
+            id="lightbox-close"
+            class="lightbox-close"
+            aria-label="Close artwork">
+        &times;
+    </button>
 
-        <img id="lightbox-image" alt="">
+    <div class="lightbox-content">
 
-        <p id="lightbox-caption"></p>
+        <div class="lightbox-artwork">
 
-    </dialog>
+            <img id="lightbox-image" alt="">
+
+            <p id="lightbox-caption"></p>
+
+        </div>
+
+        <section id="lightbox-lyrics"
+                 class="lightbox-lyrics"
+                 aria-label="Song lyrics"
+                 hidden>
+
+            <h2>SONG LYRICS</h2>
+
+            <div id="lyrics-text"></div>
+
+        </section>
+
+    </div>
+
+</dialog>
 
 
     <!-- JAVASCRIPT -->
