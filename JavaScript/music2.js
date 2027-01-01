@@ -5,52 +5,62 @@ const songs = [
     {
         title: "Adult Child Mind",
         file: "Music/VolumeTwo/Adult_Child mind.mp3",
-        artwork: "Images/VolumeTwo/Adultchildmind.png"
+        artwork: "Images/VolumeTwo/Adultchildmind.png",
+        description: "A deeply personal exploration of how childhood experiences can continue to shape an adult's emotional world, relationships and coping mechanisms. Following a child who finds refuge in digital worlds and later other forms of escape, the song reveals how growing older does not necessarily mean leaving the past behind."
     },
     {
         title: "Blackened Repetition",
         file: "Music/VolumeTwo/BlackenedRepetition.mp3",
-        artwork: "Images/VolumeTwo/BlackenedRepetition.png"
+        artwork: "Images/VolumeTwo/BlackenedRepetition.png",
+        description: "A powerful warning against the destructive cycles that make the future resemble the past, turning temporary victories into familiar defeats. Challenging the illusion that repetition is an unavoidable fate, the song encourages reaching beyond isolation, accepting support and making the changes necessary to break the cycle."
     },
     {
         title: "Blister",
         file: "Music/VolumeTwo/Blister.mp3",
-        artwork: "Images/VolumeTwo/Blister.png"
+        artwork: "Images/VolumeTwo/Blister.png",
+        description: "An intimate reflection on how the wounds of yesterday can cause us to reject the very affection we long to receive. Using a blister as a metaphor for unresolved emotional pain, the song explores how the possibility of new love can awaken old fears rather than create them."
     },
     {
         title: "Flickering Light",
         file: "Music/VolumeTwo/FlickeringLight.mp3",
-        artwork: "Images/VolumeTwo/FlickeringLight.png"
+        artwork: "Images/VolumeTwo/FlickeringLight.png",
+        description: "A reflective exploration of searching for a meaningful purpose that can replace destructive habits while battling the negative beliefs inherited from the past. Represented by a fragile but persistent light, the song captures the uncertainty of whether a new goal is another form of escape or a genuine opportunity for change."
     },
     {
         title: "Forest of Hype",
         file: "Music/VolumeTwo/Forestofhype.mp3",
-        artwork: "Images/VolumeTwo/ForestofHype.png"
+        artwork: "Images/VolumeTwo/ForestofHype.png",
+        description: "A defiant examination of herd mentality, social conformity and the influence of popularity and media on individual thought. Using a forest as a metaphor for a society where dominant voices overshadow independent thinkers, the song celebrates the courage to create, question and follow a path of one's own."
     },
     {
         title: "Hermit Hearts Paradise",
         file: "Music/VolumeTwo/HermitHeartsParadise.mp3",
-        artwork: "Images/VolumeTwo/HermitHeartsParadise.png"
+        artwork: "Images/VolumeTwo/HermitHeartsParadise.png",
+        description: "An unconventional celebration of chosen solitude as a place of independence, self-reflection and freedom from emotional manipulation. Challenging the assumption that being alone necessarily means being lonely, the song portrays a world where personal goals and inner peace take precedence over the demands and compromises of relationships."
     },
     {
         title: "How Many Faces",
         file: "Music/VolumeTwo/Howmanyfaces.mp3",
-        artwork: "Images/VolumeTwo/HowManyFaces.png"
+        artwork: "Images/VolumeTwo/HowManyFaces.png",
+        description: "A confronting exploration of social deception, shifting personalities and the power gained through presenting different faces to different people. The song also questions whether the danger perceived behind those friendly appearances comes from genuine instinct or a wounded sense of trust, while examining the social cost of refusing to conform."
     },
     {
         title: "Spark Me Up",
         file: "Music/VolumeTwo/Sparkmeup.mp3",
-        artwork: "Images/VolumeTwo/SparkMeUp.png"
+        artwork: "Images/VolumeTwo/SparkMeUp.png",
+        description: "A raw portrayal of suppressed anger becoming a destructive force that feeds isolation, rejects affection and searches for reasons to ignite itself. Through imagery of fire, demons and a puppet master, the song exposes how the desire for revenge can consume a person until their greatest battle is against the rage within."
     },
     {
         title: "The Seed",
         file: "Music/VolumeTwo/Theseed.mp3",
-        artwork: "Images/VolumeTwo/TheSeed.png"
+        artwork: "Images/VolumeTwo/TheSeed.png",
+        description: "A hopeful exploration of allowing new possibilities to take root in a mind that has long been shaped by fear and painful experiences. Using the growth of a seed as a metaphor for emotional renewal, the song challenges the belief that yesterday determines tomorrow and embraces the uncertainty necessary for personal growth."
     },
     {
         title: "The Wedge",
         file: "Music/VolumeTwo/Thewedge.mp3",
-        artwork: "Images/VolumeTwo/thewedge.png"
+        artwork: "Images/VolumeTwo/thewedge.png",
+        description: "An emotionally charged journey through the lasting consequences of a painful relationship and the protective barriers built in its aftermath. Representing the past as a wedge between oneself and the outside world, the song confronts the painful realisation that the very defences which once enabled survival can eventually become a prison."
     }
 ];
 
@@ -174,8 +184,7 @@ function playSong(songNumber) {
 
     songTitle.textContent = selectedSong.title;
 
-    songDescription.textContent =
-        "Now playing from Forge Frequency Volume Two.";
+    songDescription.textContent = selectedSong.description;
 
 
     // CLEAR PREVIOUS ALBUM ARTWORK

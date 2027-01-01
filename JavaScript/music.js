@@ -1,56 +1,66 @@
 
-// FORGE FREQUENCY - MUSIC PLAYER
+ // FORGE FREQUENCY - MUSIC PLAYER
 
 const songs = [
     {
         title: "Attractive Devotee",
         file: "Music/Attractive Devotee.mp3",
-        artwork: "Images/AttractiveDevotee.png"
+        artwork: "Images/AttractiveDevotee.png",
+        description: "An intimate reflection on an unexpected connection during a difficult chapter in life, where a woman's teachings of faith become intertwined with romantic attraction. The song questions whether the desire for her return stems from spiritual curiosity, loneliness or a growing affection for the woman behind the message."
     },
     {
         title: "Drama Queen",
         file: "Music/Drama Queen.mp3",
-        artwork: "Images/DramaQueen2.png"
+        artwork: "Images/DramaQueen2.png",
+        description: "A defiant exploration of emotional manipulation, manufactured conflict and the exploitation of victimhood to gain social attention. Using theatrical imagery, the song exposes how deliberately provoking a reaction can turn someone into a villain, allowing another to claim centre stage at the expense of their reputation."
     },
     {
         title: "Share Your Hands With Me",
         file: "Music/Share Your Hands With Me.mp3",
-        artwork: "Images/SYHWM.png"
+        artwork: "Images/SYHWM.png",
+        description: "A sensual expression of romantic desire, physical intimacy and the vulnerability of placing your trust in another. Through playful references to sin and contrasting imagery of fire and ice, the song celebrates passionate connection and the willingness to embrace a lover through their changing emotional tides."
     },
     {
         title: "When the Ice Is Thin",
         file: "Music/When the Ice Is Thin.mp3",
-        artwork: "Images/WIT.png"
+        artwork: "Images/WIT.png",
+        description: "A powerful reflection on emotional fragility and the unintended consequences of well-meaning interference. Using thin ice as a metaphor for inner struggles, the song explores the importance of compassion, personal space and finding strength from within."
     },
     {
         title: "Words to Walls",
         file: "Music/Words to walls.mp3",
-        artwork: "Images/WordstoWalls.png"
+        artwork: "Images/WordstoWalls.png",
+        description: "An intimate exploration of romantic longing and the emotional barriers built by someone wounded by past love. Moving from subtle hints to an honest declaration of desire, the song captures the uncertainty of whether heartfelt words can reach a guarded heart or disappear against its protective walls."
     },
     {
         title: "Choose you",
         file: "Music/Choose_you.mp3",
-        artwork: "Images/ChooseYou.png"
+        artwork: "Images/ChooseYou.png",
+        description: "A heartfelt escape from the pressures and expectations of everyday society into the warmth of human connection. Celebrating intimacy and personal choice, the song explores how a moment of genuine companionship can help us rediscover our humanity."
     },
     {
         title: "Home in my arms",
         file: "Music/HMA.mp3",
-        artwork: "Images/HomeInMyArms.png"
+        artwork: "Images/HomeInMyArms.png",
+        description: "A tender love song about emotional sanctuary, acceptance and the healing power of companionship. Through images of warmth, shelter and new beginnings, it celebrates a love that offers comfort without demanding that every broken piece be repaired."
     },
     {
         title: "Power of the crowd",
         file: "Music/PC.mp3",
-        artwork: "Images/PoweroftheCrowd.png"
+        artwork: "Images/PoweroftheCrowd.png",
+        description: "An emotionally charged exploration of how outside opinions and social pressure can divide two people who once shared a life. Told through the pain of a fractured relationship, the song questions what happens when private struggles become public judgement."
     },
     {
         title: "One Plus One",
         file: "Music/OPO.mp3",
-        artwork: "Images/OnePLusOne.png"
+        artwork: "Images/OnePLusOne.png",
+        description: "A deeply introspective examination of loneliness, romantic longing and the cycle of escaping emotional pain through alcohol and imagination. Using a simple mathematical expression as a metaphor, the song explores the complicated relationship between connection, isolation and self-discovery."
     },
     {
         title: "Lost on a beach",
         file: "Music/LB.mp3",
-        artwork: "Images/LostonaBeach.png"
+        artwork: "Images/LostonaBeach.png",
+        description: "A reflective journey towards freedom, inner peace and release from the pressures of life and self-judgement. Using the beach as both a physical retreat and a metaphor for emotional liberation, the song explores the beauty of losing yourself in a moment where fears, expectations and inner criticism no longer hold you captive."
     }
 ];
 
@@ -174,8 +184,7 @@ function playSong(songNumber) {
 
     songTitle.textContent = selectedSong.title;
 
-    songDescription.textContent =
-        "Now playing from the Forge Frequency collection.";
+    songDescription.textContent = selectedSong.description;
 
 
     // CLEAR PREVIOUS ALBUM ARTWORK

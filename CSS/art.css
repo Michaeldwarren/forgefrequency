@@ -735,36 +735,44 @@ html {
 /* ALBUM COLLECTIONS LAYOUT */
 
 .album-collections {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
     gap: 25px;
     width: 100%;
 }
 
 .album-collections > .album-collection {
+    flex: 0 0 calc((100% - 50px) / 3);
     min-width: 0;
+    max-width: 100%;
     margin: 15px 0;
 }
 
-/* EXPANDED COLLECTION USES FULL WIDTH */
+/* TABLET ALBUM LAYOUT */
 
-.album-collections > .album-collection[open] {
-    grid-column: 1 / -1;
+@media screen and (max-width: 1024px) {
+    .album-collections > .album-collection {
+        flex-basis: calc((100% - 25px) / 2);
+    }
 }
 
 /* MOBILE ALBUM LAYOUT */
 
 @media screen and (max-width: 700px) {
-
     .album-collections {
-        grid-template-columns: 1fr;
         gap: 15px;
     }
 
+    .album-collections > .album-collection {
+        flex-basis: 100%;
+    }
 }
 
-.album-collections:has(> .album-collection[open])
-> .album-collection {
-    grid-column: 1 / -1;
+/* EXPANDED COLLECTIONS RETAIN FULL WIDTH */
+
+.album-collections > .album-collection[open],
+.album-collections:has(> .album-collection[open]) > .album-collection {
+    flex-basis: 100%;
 }
