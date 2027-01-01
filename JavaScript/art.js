@@ -218,3 +218,56 @@ lightbox.addEventListener("close", function() {
     lightbox.classList.remove("has-lyrics");
 
 });
+
+
+// =================================
+// AUTOMATIC ALBUM COLLECTION SCROLLING
+// =================================
+
+const albumCollections = document.querySelectorAll(".album-collection");
+
+albumCollections.forEach(collection => {
+
+    collection.addEventListener("toggle", function() {
+
+        // ONLY SCROLL WHEN A COLLECTION OPENS
+
+        if (!collection.open) return;
+
+
+        // FIND THE SELECTED ALBUM COVER
+
+        const albumCover = collection.querySelector(".album-cover");
+
+        if (!albumCover) return;
+
+
+        // RESPECT REDUCED MOTION PREFERENCES
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+
+        // WAIT FOR THE GALLERY LAYOUT TO UPDATE
+
+        requestAnimationFrame(() => {
+
+            requestAnimationFrame(() => {
+
+                if (!collection.open) return;
+
+                albumCover.scrollIntoView({
+
+                    behavior: reducedMotion ? "instant" : "smooth",
+                    block: "start"
+
+                });
+
+            });
+
+        });
+
+    });
+
+});
